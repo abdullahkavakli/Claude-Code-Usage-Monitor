@@ -1,0 +1,8 @@
+# Local runtime and state; never commit these.
+.venv/
+python/
+bin/
+cache/
+state/
+tray.log
+__pycache__/
